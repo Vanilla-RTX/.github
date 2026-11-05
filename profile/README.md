@@ -18,7 +18,7 @@
 
 <br>
 
-### Repositories
+### Public Repositories
 
 | Repository | What it is | Type |
 |---|---|---|
