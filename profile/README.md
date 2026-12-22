@@ -1,8 +1,4 @@
 <p align="center">
-  <a href="https://vanillartx.net"><img src="assets/vanilla-rtx-title.png" alt="Vanilla RTX" width="480"></a>
-</p>
-
-<p align="center">
   The default ray-traced look for Minecraft Bedrock, and everything built around it.<br>
   Resource packs, a companion app, add-ons and open-source tools for Minecraft with RTX.<br>
   Free for everyone, in continuous development since 2020.
@@ -16,7 +12,7 @@
   <a href="https://ko-fi.com/cubeir"><img alt="Support on Ko-fi" src="https://img.shields.io/badge/-support%20the%20project-F4E9D3?style=flat-square&logo=ko-fi&logoColor=F4E9D3&labelColor=555555"></a>
 </p>
 
-Here you can find some of the public repositories related to the Vanilla RTX project.  
+Here you will only find some of the public repositories related to the Vanilla RTX project.  
 To discover everything, visit the official website at [vanillartx.net](https://vanillartx.net/)
 
 ### Get involved
